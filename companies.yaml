@@ -23,16 +23,134 @@
 # noise and makes the prefilter counts impossible to reason about.
 
 companies:
-  - {ats: greenhouse, slug: stripe,      name: Stripe}
-  - {ats: greenhouse, slug: databricks,  name: Databricks}
-  - {ats: greenhouse, slug: cloudflare,  name: Cloudflare}
-  - {ats: greenhouse, slug: figma,       name: Figma}
-  - {ats: greenhouse, slug: dropbox,     name: Dropbox}
-  - {ats: greenhouse, slug: coinbase,    name: Coinbase}
-  - {ats: greenhouse, slug: reddit,      name: Reddit}
-  - {ats: lever,      slug: voleon,      name: Voleon}
-
-  - {ats: ashby,      slug: openai,      name: OpenAI}
-  - {ats: ashby,      slug: ramp,        name: Ramp}
-  - {ats: ashby,      slug: linear,      name: Linear}
-  - {ats: ashby,      slug: vanta,       name: Vanta}
+  - {ats: greenhouse, slug: databricks, name: Databricks}
+  - {ats: ashby, slug: snowflake, name: Snowflake}
+  - {ats: greenhouse, slug: stripe, name: Stripe}
+  - {ats: greenhouse, slug: fivetran, name: Fivetran}
+  - {ats: greenhouse, slug: starburst, name: Starburst}
+  - {ats: ashby, slug: anyscale, name: Anyscale}
+  - {ats: greenhouse, slug: gitlab, name: GitLab}
+  - {ats: greenhouse, slug: samsara, name: Samsara}
+  - {ats: greenhouse, slug: okta, name: Okta}
+  - {ats: greenhouse, slug: mongodb, name: MongoDB}
+  - {ats: greenhouse, slug: coinbase, name: Coinbase}
+  - {ats: greenhouse, slug: razorpaysoftwareprivatelimited, name: Razorpay}
+  - {ats: lever, slug: meesho, name: Meesho}
+  - {ats: ashby, slug: apollo, name: Apollo}
+  - {ats: ashby, slug: sarvam, name: Sarvam}
+  - {ats: greenhouse, slug: groww, name: Groww}
+  - {ats: lever, slug: cred, name: CRED}
+  - {ats: greenhouse, slug: druva, name: Druva}
+  - {ats: greenhouse, slug: twilio, name: Twilio}
+  - {ats: ashby, slug: supabase, name: Supabase}
+  - {ats: ashby, slug: clickhouse, name: ClickHouse}
+  - {ats: ashby, slug: temporal, name: Temporal}
+  - {ats: ashby, slug: openai, name: OpenAI}
+  - {ats: ashby, slug: atlan, name: Atlan}
+  - {ats: ashby, slug: harvey, name: Harvey}
+  - {ats: lever, slug: palantir, name: Palantir}
+  - {ats: ashby, slug: notion, name: Notion}
+  - {ats: greenhouse, slug: airbnb, name: Airbnb}
+  - {ats: ashby, slug: pinecone, name: Pinecone}
+  - {ats: greenhouse, slug: anthropic, name: Anthropic}
+  - {ats: greenhouse, slug: datadog, name: Datadog}
+  - {ats: greenhouse, slug: cloudflare, name: Cloudflare}
+  - {ats: greenhouse, slug: figma, name: Figma}
+  - {ats: greenhouse, slug: scaleai, name: Scale AI}
+  - {ats: greenhouse, slug: cockroachlabs, name: Cockroach Labs}
+  - {ats: greenhouse, slug: instacart, name: Instacart}
+  - {ats: greenhouse, slug: brex, name: Brex}
+  - {ats: greenhouse, slug: duolingo, name: Duolingo}
+  - {ats: greenhouse, slug: pinterest, name: Pinterest}
+  - {ats: greenhouse, slug: roblox, name: Roblox}
+  - {ats: greenhouse, slug: vercel, name: Vercel}
+  - {ats: greenhouse, slug: mercury, name: Mercury}
+  - {ats: greenhouse, slug: asana, name: Asana}
+  - {ats: greenhouse, slug: verkada, name: Verkada}
+  - {ats: greenhouse, slug: dropbox, name: Dropbox}
+  - {ats: greenhouse, slug: block, name: Block}
+  - {ats: greenhouse, slug: affirm, name: Affirm}
+  - {ats: greenhouse, slug: sofi, name: SoFi}
+  - {ats: greenhouse, slug: chime, name: Chime}
+  - {ats: greenhouse, slug: lithic, name: Lithic}
+  - {ats: greenhouse, slug: elastic, name: Elastic}
+  - {ats: greenhouse, slug: grafanalabs, name: Grafana Labs}
+  - {ats: greenhouse, slug: neo4j, name: Neo4j}
+  - {ats: greenhouse, slug: algolia, name: Algolia}
+  - {ats: greenhouse, slug: mixpanel, name: Mixpanel}
+  - {ats: greenhouse, slug: newrelic, name: New Relic}
+  - {ats: greenhouse, slug: launchdarkly, name: LaunchDarkly}
+  - {ats: greenhouse, slug: circleci, name: CircleCI}
+  - {ats: greenhouse, slug: buildkite, name: Buildkite}
+  - {ats: greenhouse, slug: fastly, name: Fastly}
+  - {ats: greenhouse, slug: gemini, name: Gemini}
+  - {ats: greenhouse, slug: ripple, name: Ripple}
+  - {ats: greenhouse, slug: fireblocks, name: Fireblocks}
+  - {ats: greenhouse, slug: billcom, name: BILL}
+  - {ats: greenhouse, slug: oscar, name: Oscar Health}
+  - {ats: greenhouse, slug: dremio, name: Dremio}
+  - {ats: greenhouse, slug: reddit, name: Reddit}
+  - {ats: greenhouse, slug: discord, name: Discord}
+  - {ats: greenhouse, slug: coursera, name: Coursera}
+  - {ats: greenhouse, slug: canonical, name: Canonical}
+  - {ats: greenhouse, slug: gleanwork, name: Glean}
+  - {ats: greenhouse, slug: coreweave, name: CoreWeave}
+  - {ats: greenhouse, slug: togetherai, name: Together AI}
+  - {ats: greenhouse, slug: brave, name: Brave}
+  - {ats: greenhouse, slug: make, name: Make}
+  - {ats: greenhouse, slug: bigid, name: BigID}
+  - {ats: greenhouse, slug: onetrust, name: OneTrust}
+  - {ats: greenhouse, slug: dataiku, name: Dataiku}
+  - {ats: greenhouse, slug: dominodatalab, name: Domino Data Lab}
+  - {ats: greenhouse, slug: greenhouse, name: Greenhouse}
+  - {ats: ashby, slug: linear, name: Linear}
+  - {ats: ashby, slug: ramp, name: Ramp}
+  - {ats: ashby, slug: cohere, name: Cohere}
+  - {ats: ashby, slug: sierra, name: Sierra}
+  - {ats: ashby, slug: langchain, name: LangChain}
+  - {ats: ashby, slug: airbyte, name: Airbyte}
+  - {ats: ashby, slug: perplexity, name: Perplexity}
+  - {ats: ashby, slug: writer, name: Writer}
+  - {ats: ashby, slug: character, name: Character AI}
+  - {ats: ashby, slug: elevenlabs, name: ElevenLabs}
+  - {ats: ashby, slug: runway, name: Runway}
+  - {ats: ashby, slug: midjourney, name: Midjourney}
+  - {ats: ashby, slug: mercor, name: Mercor}
+  - {ats: ashby, slug: decagon, name: Decagon}
+  - {ats: ashby, slug: bland, name: Bland}
+  - {ats: ashby, slug: artisan, name: Artisan}
+  - {ats: ashby, slug: hex, name: Hex}
+  - {ats: ashby, slug: motherduck, name: MotherDuck}
+  - {ats: ashby, slug: modal, name: Modal}
+  - {ats: ashby, slug: fireworks, name: Fireworks AI}
+  - {ats: ashby, slug: sentry, name: Sentry}
+  - {ats: ashby, slug: posthog, name: PostHog}
+  - {ats: ashby, slug: docker, name: Docker}
+  - {ats: ashby, slug: redis, name: Redis}
+  - {ats: ashby, slug: lambda, name: Lambda}
+  - {ats: ashby, slug: railway, name: Railway}
+  - {ats: ashby, slug: render, name: Render}
+  - {ats: ashby, slug: zapier, name: Zapier}
+  - {ats: ashby, slug: n8n, name: n8n}
+  - {ats: ashby, slug: astronomer, name: Astronomer}
+  - {ats: ashby, slug: zilliz, name: Zilliz}
+  - {ats: ashby, slug: amplitude, name: Amplitude}
+  - {ats: ashby, slug: fullstory, name: FullStory}
+  - {ats: ashby, slug: hightouch, name: Hightouch}
+  - {ats: ashby, slug: benchling, name: Benchling}
+  - {ats: ashby, slug: plaid, name: Plaid}
+  - {ats: ashby, slug: clickup, name: ClickUp}
+  - {ats: ashby, slug: deepgram, name: Deepgram}
+  - {ats: ashby, slug: pika, name: Pika}
+  - {ats: ashby, slug: suno, name: Suno}
+  - {ats: ashby, slug: hedra, name: Hedra}
+  - {ats: ashby, slug: synthesia, name: Synthesia}
+  - {ats: ashby, slug: webflow, name: Webflow}
+  - {ats: ashby, slug: crisp, name: Crisp}
+  - {ats: ashby, slug: uipath, name: UiPath}
+  - {ats: ashby, slug: influxdata, name: InfluxData}
+  - {ats: lever, slug: spotify, name: Spotify}
+  - {ats: lever, slug: paytm, name: Paytm}
+  - {ats: lever, slug: mindtickle, name: Mindtickle}
+  - {ats: ashby, slug: vanta, name: Vanta}
+  - {ats: ashby, slug: voleon, name: Voleon}

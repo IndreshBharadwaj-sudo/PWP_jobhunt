@@ -37,7 +37,6 @@ filters:
     # "Senior" at 2.5 years is a consistent 3-4 from the screener — dropping it
     # here is free, dropping it after an LLM call is not. Delete this line once
     # you are ~4 years in, or if you want to stretch-apply anyway.
-    - '\bsenior\b'
     - '\b(director|vp|vice president|head of|chief|cto)\b'
     - '\b(manager|management)\b'
     - '\b(intern|internship|apprentice|trainee)\b'                # too junior
@@ -57,7 +56,7 @@ filters:
 
   # Drop postings older than this. Set to null to disable.
   # Boards often re-stamp `updated_at`, so this is a soft signal, not a promise.
-  max_age_days: 30
+  max_age_days: 5
 
 # --- LLM stages -------------------------------------------------------------
 screen_batch_size: 8      # jobs per screening call. Higher = cheaper, sloppier.
